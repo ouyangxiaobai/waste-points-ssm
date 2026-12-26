@@ -1,0 +1,4 @@
+build/
+result*.html
+*.class
+*.jar
